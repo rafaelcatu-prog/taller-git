@@ -1,6 +1,6 @@
 import random
 
-# Lista  de art
+# Lista  de artS
 e ASCII simple para el saludo
 artes = [
     """

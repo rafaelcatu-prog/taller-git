@@ -24,7 +24,7 @@ artes = [
 
 def saludar():
     nombre = input("¿Cómo te llamas? ")
-    print(f"\n¡Hola, {nombre}! Qué gusto saludarte.")
+    print(f"\n🚀 ¡Hola, {nombre}! Bienvenido al programa.")
     print(random.choice(artes))
 
 if __name__ == "__main__":
